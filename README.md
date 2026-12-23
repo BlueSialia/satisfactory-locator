@@ -24,12 +24,11 @@ Clone the repository and install dependencies:
 ```bash
 git clone git@github.com:BlueSialia/satisfactory-locator.git
 cd satisfactory-locator
+./setup-hooks.sh
 npm install
 ```
 
 With Nix and direnv installed, run `direnv allow` after cloning to enter the pinned development shell automatically. Without direnv, use `nix develop`.
-
-Run `./setup-hooks.sh` once to enable the local Conventional Commits hook.
 
 ### Running the Client
 
@@ -97,8 +96,6 @@ To preview the production build locally:
 npm run preview
 ```
 
-Vite uses relative asset URLs so the build works at a GitHub Pages repository URL with a repository-name prefix.
-
 ## Built With
 
 | Dependency | Purpose |
@@ -121,7 +118,7 @@ Please read [CONTRIBUTING.md](https://gist.github.com/PurpleBooth/b24679402957c6
 
 ## Versioning
 
-We use [SemVer](http://semver.org/) for versioning. For the versions available, see the [tags on this repository](https://github.com/BlueSialia/satisfactory-locator/tags).
+We use [SemVer](https://semver.org/) for versioning. For the versions available, see the [tags on this repository](https://github.com/BlueSialia/satisfactory-locator/tags).
 
 ## Authors
 
